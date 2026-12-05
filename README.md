@@ -8,20 +8,22 @@ Do Nifty 50 companies meaningfully disclose ESG data as mandated under SEBI BRSR
 
 ## KPI Framework - 11 Indicators
 
-### Environmental - 6 indicators
-1. Energy intensity - P6 Q1 - Essential + Core
-2. Water consumption - P6 Q3 - Essential + Core
-3. GHG Scope 1 emissions - P6 Q7 - Essential + Core
-4. GHG Scope 2 emissions - P6 Q7 - Essential + Core
-5. Waste generation - P6 Q9 - Essential + Core
-6. Scope 3 emissions - P6 Q2 - Leadership
+### Environmental - 3 indicators
+1. Water discharge  - P6 Q4 - Essential + Core
+2. Waste management - P6 Q4 - Essential + Core
+3. Scope 3 emissions - P6 Q2 - Leadership
 
-### Social - 5 indicators
-7. Health and safety LTIFR - P3 Q11 - Essential + Core
-8. Women in workforce percent - P3 Q20 - Essential + Core
-9. Differently abled employees - P3 Q20 - Essential
-10. Human rights training percent - P5 Q1 - Essential
-11. CSR beneficiary outcomes - P8 Q6 - Essential
+### Social - 4 indicators
+4. Number of days of accounts payable - P1 Q8 - Essential + Core
+5. Gross wages paid to females as % of total wages paid by the entity - P5 Q3b - Essential + Core
+6. Details of safety-related incidents - P3 Q11 - Essential + Core
+7. Human rights training per cent - P5 Q1 - Essential
+
+### Governance - 4 Indicators
+8. Details of Social Impact Assessment of projects - P8 Q1 - Essential
+9. Information on rehabilitation and resettlement - P8 Q2 - Essential
+10. Job creation in smaller towns - P8 Q5 - Essential + Core
+11. Information relating to data breaches - P9 Q7 - Essential + Core
 
 ## KPI Selection Criteria
 1. SEBI mandate - All Essential indicators are mandatory under BRSR (SEBI circular May 2021, effective FY2022-23 for top 1000 listed companies).
@@ -29,10 +31,10 @@ Do Nifty 50 companies meaningfully disclose ESG data as mandated under SEBI BRSR
 Governance indicators were excluded due to near-zero variation among large listed companies. Scope 3 was retained to test whether voluntary disclosure ambition correlates with Essential indicator quality.
 
 ## Scoring Methodology
-Each company is scored 0 to 2 per KPI:
-- 0 means not disclosed at all
-- 1 means mentioned vaguely or qualitative only
-- 2 means quantified with actual data and numbers
+Each company is scored 0 to 1 per KPI:
+- 1 means authentic disclosure — the company provides the exact quantitative data requested by the BRSR format for the entire reporting entity
+- 0 means evasion — the company evades the requirement. Evasion can take different forms: data is missing entirely, use of narrative text instead of a hard number, claim of ‘Not Applicable’ to bypass the metric, or manipulation of the data (e.g. footnote states a changed formula or restricted reporting boundary)
+- 
 
 ## Data Source
 Annual reports FY2023-24 of Nifty 50 companies, sourced from BSE/NSE filings. BRSR section reviewed directly.
