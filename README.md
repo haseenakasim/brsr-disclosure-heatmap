@@ -47,3 +47,13 @@ Annual reports FY2023-24 of Nifty 50 companies, sourced from BSE/NSE filings. BR
 - data/processed/
 - figures/
 - notebooks/
+
+![Company by KPI disclosure heatmap](figures/brsr_heatmap_final.png)
+
+![Sector-wise disclosure rates bar chart](figures/sector_disclosure_rates.png)
+
+![E vs S vs G disclosure rate by sector chart](figures/esg_breakdown_by_sector.png)
+
+![Disclosure rate per KPI bar chart](figures/kpi_disclosure_rates.png)
+
+![BRSR disclosure score lollipop chart ranking all companies](figures/company_ranking.png)
